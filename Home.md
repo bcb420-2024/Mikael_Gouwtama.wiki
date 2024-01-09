@@ -1,3 +1,4 @@
 Welcome to the Mikael_Gouwtama wiki!
 
-* Hi!
+# About Me
+Hello, My name is
