@@ -6,6 +6,6 @@ Hello, My name is Mikael Gouwtama. I am currently a fourth-year student speciali
 Feel free to contact me at mikael.gouwtama@mail.utoronto.ca 
 
 ## Journal
-1. [Setting up wiki](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Setting-up-wiki)
+1. [Setting up wiki and account](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Setting-up-wiki-and-account)
 
 
