@@ -1,7 +1,7 @@
-Welcome to the Mikael_Gouwtama wiki!
+Welcome to the Mikael_Gouwtama wiki 😎!
 
 # About Me
-Hello, My name is Mikael Gouwtama. I am currently a fourth-year student specializing in Health and Disease. I am also a research student at Yang Lab at Sunnybrook Research Institute, where we investigate the roles of Circular RNAs in regulating cardiac cell activities. My research interests also include digital health devices and breakthroughs in streamlining healthcare, like Google Glasses for telemedicine.
+Hello, My name is Mikael Gouwtama. I am currently a fourth-year student specializing in Health and Disease. I am also a research student at Yang Lab at Sunnybrook Research Institute, where we investigate the roles of Circular RNAs in regulating cardiac cell activities. My research interests also include digital health devices and breakthroughs in streamlining healthcare, like Google Glasses for telemedicine 🤓.
 
 Feel free to contact me at mikael.gouwtama@mail.utoronto.ca 
 
