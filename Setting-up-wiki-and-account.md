@@ -14,3 +14,14 @@ Get started with the BCB420 course by setting up the GitHub account, creating a 
 1. Once given access to the BCB420-2024 page, set up a personal Student Wiki page
 2. Add a journal entry (this page)
 3. Add links to my wiki and repo to the main [Student Wiki page](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki)
+
+## Docker Installation and Setup
+1. Download and install Docker desktop from the [Docker](https://docs.docker.com/get-docker/) website
+> * Selected the Docker desktop for Mac with Apple Silicon since I am using an M1 Macbook
+2. Open Terminal and navigate to the directory on my system, where I plan on keeping all your code
+> * For example: /Users/mikael/bcb420_code
+3. Create a new image and container from the bcb420 Dockerfile by running the following command: 
+> * ```docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64```
+> * **-arm64** is added as I am using an Apple Silicon device
+
+##
