@@ -1,5 +1,7 @@
 # Objective
-Get started with the BCB420 course by setting up the GitHub account, creating a personal GitHub wiki page, installing Docker, and creating a Docker container and image from the course Docker image.
+Get started with the BCB420 course by setting up the GitHub account, creating a personal GitHub wiki page, installing Docker, and creating a Docker container and image from the course Docker image. 
+
+Located at the end is the 
 
 #### Estimated time to complete
 50 minutes
@@ -23,5 +25,17 @@ Get started with the BCB420 course by setting up the GitHub account, creating a 
 3. Create a new image and container from the bcb420 Dockerfile by running the following command: 
 > * ```docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64```
 > * **-arm64** is added as I am using an Apple Silicon device
+4. Navigate to [localhost:8787](http://localhost:8787/) on a web browser
+5. Sign in to the Rstudio using the following username and password:
+> * Username: ```rstudio```
+> * Password: ```changeit```
+<img width="1155" alt="Screenshot 2024-01-10 at 7 52 13 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/a6a51138-e0f3-43d9-a373-c791057504a4">
+
+6. Create your first notebook in the docker Rstudio
+<img width="1512" alt="Screenshot 2024-01-10 at 7 53 38 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/bbde2b49-3449-4e90-b1c9-17df23714bb4">
+
+7. Save it and find the newly created file on your computer
+<img width="912" alt="Screenshot 2024-01-10 at 7 56 32 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/8a67c8a6-d322-415a-8fc5-1d7b55e932c8">
 
 ##
+- [x] Checked
