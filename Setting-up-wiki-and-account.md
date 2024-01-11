@@ -13,4 +13,4 @@ Get started with the BCB420 course by setting up the GitHub account, creating a 
 ## GitHub Wiki setup
 1. Once given access to the BCB420-2024 page, set up a personal Student Wiki page
 2. Add a journal entry (this page)
-3. 
+3. Add links to your wiki and repo to the main [Student Wiki page](https://github.com/bcb420-2024/Student-Wiki/wiki)
