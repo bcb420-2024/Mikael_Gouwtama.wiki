@@ -1,9 +1,7 @@
 # Objective
 Get started with the BCB420 course by setting up the GitHub account, creating a personal GitHub wiki page, installing Docker, and creating a Docker container and image from the course Docker image. 
 
-Located at the end is the 
-
-#### Estimated time to complete
+### Estimated time to complete
 50 minutes
 
 ## GitHub account setup
@@ -37,5 +35,22 @@ Located at the end is the
 7. Save it and find the newly created file on your computer
 <img width="912" alt="Screenshot 2024-01-10 at 7 56 32 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/8a67c8a6-d322-415a-8fc5-1d7b55e932c8">
 
-##
-- [x] Checked
+### Important Notes
+- Do not forget to add **-arm64** to the terminal command when using an Apple Silicon device
+- Do not forget to navigate to the directory on my system, where I plan on keeping all your code. For example, ```cd BCB420_code``` on the terminal command before running the docker run command
+
+## Checklist
+- [x] submit issue in the [Student Wiki repo](https://github.com/bcb420-2024/Student-Wiki/issues) with your github name.
+- [x] Set up your Student Wiki Page in the repo that you get added to.
+- [x] Start your course journal on your repo wiki.
+- [x] Add links to your wiki and repo to the main [Student Wiki page](https://github.com/bcb420-2024/Student-Wiki/wiki)
+- [x] download and install [dockerLinks to an external site.](https://www.docker.com/products/docker-desktop)
+- [x] Create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
+- [x] Document your progress as a new entry in your journal
+
+## Next thing to do
+- [ ] Go to basic R review
+- [ ] Continue to document the course's journey on my wiki page
+
+# Licence 
+This work is licenced under the [Creative Commons International 4.0](https://creativecommons.org/licenses/by/4.0/)
