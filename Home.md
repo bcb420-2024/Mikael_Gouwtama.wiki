@@ -9,6 +9,9 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 1. [Setting up wiki and account](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Setting-up-wiki-and-account)
 2. Basic R review
 
+## Insights!
+1. R review insight
+
 # Licence
 This work is licenced under the [Creative Commons International 4.0](https://creativecommons.org/licenses/by/4.0/)
 
