@@ -2,14 +2,14 @@
 Reviewing basic R for the Quiz
 
 ## Estimated time to complete 
-1 Hour
+70 minutes
 
 ## Actual time to complete
 50 minutes for unit 2 so far
 
 # Completed Checklist
 - [x] Completed unit 2: Installed R and Rstudio, experiment with seqinr () function
-- [x] Completed unit 3:
+- [x] Completed unit 3: Midway through the R exercise basic setup
 
 # Insight notes!
 * ```seqinr::words(3, c("A", "G", "C", "U"))``` Generates a three-word vector of all the words from the four AGCU alphabets, some examples are AAA,AGU, ACG, etc.
