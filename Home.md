@@ -7,7 +7,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 
 ## Journal
 1. [Setting up wiki and account](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Setting-up-wiki-and-account)
-2. Basic R review
+2. [Basic R review](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Basic-R-Review)
 
 ## Insights!
 1. R review insight
