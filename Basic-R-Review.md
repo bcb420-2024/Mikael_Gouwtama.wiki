@@ -10,6 +10,7 @@ Reviewing basic R for the Quiz
 # Completed Checklist
 - [x] Completed unit 2: Installed R and Rstudio, experiment with seqinr () function
 - [x] Completed unit 3: Completed the R exercise basic setup and work with it
+- [x] Completed unit 4: Understand the difference between R scripts and R notebook
 
 # Insight notes!
 * ```seqinr::words(3, c("A", "G", "C", "U"))``` Generates a three-word vector of all the words from the four AGCU alphabets, some examples are AAA,AGU, ACG, etc.
