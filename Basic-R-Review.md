@@ -5,7 +5,7 @@ Reviewing basic R for the Quiz
 1 Hour
 
 ## Actual time to complete
-105 minutes, finished unit 3
+115 minutes, finished unit 4
 
 # Completed Checklist
 - [x] Completed unit 2: Installed R and Rstudio, experiment with seqinr () function
