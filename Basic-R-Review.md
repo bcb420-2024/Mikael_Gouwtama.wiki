@@ -21,3 +21,4 @@ Reviewing basic R for the Quiz
 * ```if (! requireNamespace("seqinr", quietly=TRUE)) { install.packages("seqinr") }``` requireNamespace() is useful because it does not produce an error when a package has not been installed. It simply returns TRUE if successful or FALSE if not. Therefore one can use the following code idiom in R scripts to avoid downloading the package every time the script is called.
 * The apropos("") function is Not case specific.
 * Variable names distinguish between upper case and lower case letters.
+* Always use || and && in control structures.
