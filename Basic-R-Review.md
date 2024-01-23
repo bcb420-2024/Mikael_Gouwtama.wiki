@@ -14,6 +14,7 @@ Reviewing basic R for the Quiz
 - [x] Completed unit 5: using help() to get help in R, stack overflow, etc
 - [x] Completed unit 6: Basics of R syntax
 - [x] Completed unit 7: R scalars and vectors
+- [x] Completed unit 8: Data frames
 
 # Insight notes!
 * ```seqinr::words(3, c("A", "G", "C", "U"))``` Generates a three-word vector of all the words from the four AGCU alphabets, some examples are AAA,AGU, ACG, etc.
