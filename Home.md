@@ -12,6 +12,10 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 ## Insights!
 1. R review insight
 
+##
+1. Assignment 1
+2. [Assignment 2](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/A2)
+
 # Licence
 This work is licenced under the [Creative Commons International 4.0](https://creativecommons.org/licenses/by/4.0/)
 
