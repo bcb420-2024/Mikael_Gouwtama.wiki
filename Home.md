@@ -11,6 +11,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 
 ## Insights!
 1. [five pillars of computational reproducibility](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/five-pillars-of-computational-reproducibility)
+2. Reproducible, scalable, and shareable analysis pipelines with bioinformatics 
 
 ## Assignments
 1. Assignment 1
