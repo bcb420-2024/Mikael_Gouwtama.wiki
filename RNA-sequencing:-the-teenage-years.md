@@ -1,6 +1,6 @@
 # Paper Information:
 **RNA sequencing: the teenage years**
-*By: Rory Stark, Marta Grzelak, and James Hadfield
+*By: Rory Stark, Marta Grzelak, and James Hadfield*
 
 # Overview and thoughts
 The author dives into the evolution and the current state of RNA-seq technologies, such as its progression from short-read cDNA sequencing. I agree with the authors that RNA-seq is a common experiment for studying RNA biology, especially in understanding disease and comparing their expression in the diseased and healthy cohorts. 
