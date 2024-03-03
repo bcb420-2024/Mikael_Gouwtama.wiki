@@ -1,5 +1,5 @@
 # Paper Information:
-**RNA sequencing: the teenage years**
+**RNA sequencing: the teenage years**\n
 *By: Rory Stark, Marta Grzelak, and James Hadfield*
 
 # Overview and thoughts
