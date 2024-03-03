@@ -3,6 +3,7 @@
 
 *By: Mark Ziemann, Pierre Poulain, and Anusuiya Bora*
 
+# Overview and thoughts
 The paper discusses the five pillars of computational reproducibility to improve bioinformatic and computational research reproducibility. Initially, I think this paper is very relevant to what we are doing in this course, where we are trying to reproduce the findings of other study's experiments. 
 
 The five pillars they mention are:
