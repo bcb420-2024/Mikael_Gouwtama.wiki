@@ -1,5 +1,5 @@
 # Paper Information:
-********Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers.********
+*Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers.*
 
 By: Laura Wratten, Andreas Wilm, and Jonathan Göke 
 
