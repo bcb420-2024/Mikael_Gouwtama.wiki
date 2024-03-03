@@ -10,7 +10,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 2. [Basic R review](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Basic-R-Review)
 
 ## Insights!
-1. R review insight
+1. five pillars of computational reproducibility
 
 ## Assignments
 1. Assignment 1
