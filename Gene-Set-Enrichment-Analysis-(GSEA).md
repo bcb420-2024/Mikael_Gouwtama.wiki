@@ -27,7 +27,7 @@ The mesenchymal subtype is the one with the positive scores. Below is the snapsh
 
 <img width="730" alt="Screenshot 2024-03-16 at 5 52 07 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/1db17835-569c-47f4-90e8-c4b58fa55a7e">
 
-From the figure above, we can see that of the 5416 genes, 3063 are upregulated. The gene sets that pass the FDR threshold of 25%, and P-values are also listed in the picture above.
+From the figure above, we can see that of the 5416 genes, 3063 are upregulated in this phenotype. The gene sets that pass the FDR threshold of 25%, and P-values are also listed in the picture above.
 
 ### Top gene set returned
 The top gene set returned from the mesenchymal subtype is the "Hallmark epithelial to mesenchymal transition." 
@@ -45,6 +45,38 @@ Here is the enrichment plot for this gene set:
 > * The nominal pvalue is 0.0
 > * The enrichment score is 0.8635254
 > * The normalized enrichment score is 2.562918
+> * The FDR q-value is 0.0
+
+2. How many genes are in its leading edge?
+> * There are 82 genes in its leading edge out of the 145 genes in this gene set. This translates to about 57% of the genes. 
+
+3. What is the top gene associated with this geneset?
+> * The top gene associated with this geneset is FBN1. This gene provides instructions for making a large protein called fibrillin-1
+
+## Immunoreactive Subtype
+The immunoreactive subtype is the one with the negative scores. Below is the snapshot of the results from the immunoreactive subtype analysis from GSEA:
+
+<img width="951" alt="Screenshot 2024-03-16 at 6 33 42 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/cd16bd3b-60a5-4cbc-bef2-2bb4374c8a42">
+
+
+From the figure above, we can see that of the 5416 genes, 2353 are upregulated in this phenotype. The gene sets that pass the FDR threshold of 25%, and P-values are also listed in the picture above.
+
+### Top gene set returned
+The top gene set returned from the mesenchymal subtype is the "Hallmark interferon alpha response." 
+
+Here is the GSEA summary table:
+
+<img width="953" alt="Screenshot 2024-03-16 at 6 35 39 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/e9c99990-5fa0-4c03-b47f-1efdcea86453">
+
+Here is the enrichment plot for this gene set:
+
+<img width="1489" alt="Screenshot 2024-03-16 at 6 36 05 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/f16fcf6e-7124-46de-b845-5e52abb5df76">
+
+
+1. What is its pvalue, ES, NES and FDR associated with it.
+> * The nominal pvalue is 0.0
+> * The enrichment score is -0.85694104
+> * The normalized enrichment score is -2.931366
 > * The FDR q-value is 0.0
 
 2. How many genes are in its leading edge?
