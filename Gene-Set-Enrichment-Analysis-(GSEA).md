@@ -80,7 +80,7 @@ Here is the enrichment plot for this gene set:
 > * The FDR q-value is 0.0
 
 2. How many genes are in its leading edge?
-> * There are 82 genes in its leading edge out of the 145 genes in this gene set. This translates to about 57% of the genes. 
+> * There are 58 genes in its leading edge out of the 79 genes in this gene set. This translates to about 73% of the genes. 
 
 3. What is the top gene associated with this geneset?
-> * The top gene associated with this geneset is FBN1. This gene provides instructions for making a large protein called fibrillin-1
+> * The top gene associated with this geneset is GBP4. This gene codes for the Guanylate Binding Protein 4, which are induced by interferon and hydrolyze GTP to both GDP and GMP
