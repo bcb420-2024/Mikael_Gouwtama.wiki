@@ -33,7 +33,22 @@ From the figure above, we can see that of the 5416 genes, 3063 are upregulated. 
 The top gene set returned from the mesenchymal subtype is the "Hallmark epithelial to mesenchymal transition." 
 
 Here is the GSEA summary table:
+
 <img width="1056" alt="Screenshot 2024-03-16 at 6 23 17 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/5f48ac7c-6d7c-456f-8363-be6db5eb4553">
-What is its pvalue, ES, NES and FDR associated with it.
-How many genes in its leading edge?
-What is the top gene associated with this geneset.
+
+Here is the enrichment plot for this gene set:
+
+<img width="1493" alt="Screenshot 2024-03-16 at 6 32 01 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/c6767841-6fee-446b-98a7-288382f67624">
+
+
+1. What is its pvalue, ES, NES and FDR associated with it.
+> * The nominal pvalue is 0.0
+> * The enrichment score is 0.8635254
+> * The normalized enrichment score is 2.562918
+> * The FDR q-value is 0.0
+
+2. How many genes are in its leading edge?
+> * There are 82 genes in its leading edge out of the 145 genes in this gene set. This translates to about 57% of the genes. 
+
+3. What is the top gene associated with this geneset?
+> * The top gene associated with this geneset is FBN1. This gene provides instructions for making a large protein called fibrillin-1
