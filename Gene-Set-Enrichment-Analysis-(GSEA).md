@@ -1,9 +1,7 @@
 # Practice using GSEA
-
-We are given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes (mesenchymal genes have positive scores, immunoreactive have negative scores). The data can be obtained [here](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+We are given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes (mesenchymal genes have positive scores, immunoreactive have negative scores). The data can be obtained [here.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 
 ## Parameters
-
 With that ranked list, we'll perform a GSEA pre-ranked analysis using the following parameters:
 
 * Genesets from the [baderlab geneset](https://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/) collection from March 1, 2021, containing GO biological process, no IEA and pathways. 
@@ -24,4 +22,18 @@ With that ranked list, we'll perform a GSEA pre-ranked analysis using the follow
 Here are what the parameters look like in GSEA
 <img width="993" alt="Screenshot 2024-03-16 at 5 49 55 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/7e4ec8e5-1efc-4176-96d7-e00d22ebbda9">
 
+## Mesenchymal Subtype
+The mesenchymal subtype is the one with the positive scores. Below is the snapshot of the results from the mesenchymal subtype analysis from GSEA:
 
+<img width="730" alt="Screenshot 2024-03-16 at 5 52 07 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/1db17835-569c-47f4-90e8-c4b58fa55a7e">
+
+From the figure above, we can see that of the 5416 genes, 3063 are upregulated. The gene sets that pass the FDR threshold of 25%, and P-values are also listed in the picture above.
+
+### Top gene set returned
+The top gene set returned from the mesenchymal subtype is the "Hallmark epithelial to mesenchymal transition." 
+
+Here is the GSEA summary table:
+<img width="1056" alt="Screenshot 2024-03-16 at 6 23 17 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/5f48ac7c-6d7c-456f-8363-be6db5eb4553">
+What is its pvalue, ES, NES and FDR associated with it.
+How many genes in its leading edge?
+What is the top gene associated with this geneset.
