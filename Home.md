@@ -16,7 +16,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 4. [Beetween-sample RNA-seq normalization method](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods)
 
 ## Other Homework
-1. Gene Set Enrichment Analysis
+1. [Gene Set Enrichment Analysis](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Gene-Set-Enrichment-Analysis-(GSEA))
 
 ## Assignments
 1. Assignment 1
