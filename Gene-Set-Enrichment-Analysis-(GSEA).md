@@ -13,4 +13,11 @@ With that ranked list, we'll perform a GSEA pre-ranked analysis using the follow
 > * This maximum threshold is chosen to ensure we get a smaller but meaningful result. Larger gene sets might be too general or broadly defined, leading to less specific insights into the biological processes or pathways differentiating between the two cancer subtypes.
 
 * Minimum geneset size of 15
-> * This minimum size is chosen so that the gene sets are not too narrowly defined, which might make them too specific to certain conditions or biological contexts, reducing the generalizability of the findings. We believe that 15 genes are sufficient to ensure that the sets are sufficiently broad to be relevant to the biological processes being studied while still being specific enough to provide meaningful insights.
+> * This minimum size is chosen so that the gene sets are not too narrowly defined, which might make them too specific to certain conditions or biological contexts, reducing the generalizability of the findings. 15 genes are sufficient to ensure that the sets are sufficiently broad to be relevant while still being specific enough to provide meaningful insights.
+
+* Gene set number of permutations of 2000
+> * Gene set permutation in GSEA is done to create a null distribution for the enrichment score (ES). Having this null distribution will aid in calculating the p-value in estimating the significance of an observed ES, ensuring the observed findings are not by chance.
+> * Here, 2000 is the number of times that the gene sets will be randomized in order to create a null distribution to calculate the FDR.
+
+
+
