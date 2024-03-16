@@ -4,3 +4,12 @@
 *By Mark D Robinson, Alicia Oshlack*
 
 # Overview and thoughts
+In this paper, the authors developed the Trimmed Mean of M-values (TMM) normalization method. They initially created this method to propose a solution to the issue of biases in RNA-seq data caused by differences in RNA composition between samples, which previous standard normalization methods failed to address. Consequently, this compositional bias can lead to inaccurate results and the detection of differentially expressed genes. In other words, they believe that normalization is crucial in RNA-seq data analysis, especially to remove systematic technical effects and ensure that between-sample RNA level comparisons are accurate. 
+
+They highlight that the proportion of reads for a gene depends not only on its expression level and length but also on the RNA composition of the sample.
+
+The TMM method they developed provides a more accurate expression comparison by adjusting for the varying RNA production levels. 
+
+
+
+They showed that TMM effectively normalizes data by estimating scale factors that account for these differences, which are crucial for accurate differential expression analysis.
