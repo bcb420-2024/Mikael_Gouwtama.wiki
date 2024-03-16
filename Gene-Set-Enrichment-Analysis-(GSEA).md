@@ -2,6 +2,8 @@
 
 We are given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes (mesenchymal genes have positive scores, immunoreactive have negative scores). The data can be obtained [here](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 
+## Parameters
+
 With that ranked list, we'll perform a GSEA pre-ranked analysis using the following parameters:
 
 * Genesets from the [baderlab geneset](https://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/) collection from March 1, 2021, containing GO biological process, no IEA and pathways. 
@@ -19,5 +21,7 @@ With that ranked list, we'll perform a GSEA pre-ranked analysis using the follow
 > * Gene set permutation in GSEA is done to create a null distribution for the enrichment score (ES). Having this null distribution will aid in calculating the p-value in estimating the significance of an observed ES, ensuring the observed findings are not by chance.
 > * Here, 2000 is the number of times that the gene sets will be randomized in order to create a null distribution to calculate the FDR.
 
+Here are what the parameters look like in GSEA
+<img width="993" alt="Screenshot 2024-03-16 at 5 49 55 PM" src="https://github.com/bcb420-2024/Mikael_Gouwtama/assets/71264815/7e4ec8e5-1efc-4176-96d7-e00d22ebbda9">
 
 
