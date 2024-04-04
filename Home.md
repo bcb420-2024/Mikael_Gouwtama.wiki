@@ -17,6 +17,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 5. [TMM Normalization](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/TMM-Normalization)
 6. [EdgeR DESeq Protocol Nature](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/R-and-Bioconductor-%E2%80%90-EdgeR-and-DESeq)
 7. [EdgeR update January 2024](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/EdgeR-4.0)
+8. [Annotation decay](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Outdated-Gene-Annotations)
 
 ## Other Homework
 1. G:Profiler
