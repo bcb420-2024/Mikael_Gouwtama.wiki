@@ -16,6 +16,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 4. [Beetween-sample RNA-seq normalization method](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods)
 5. [TMM Normalization](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/TMM-Normalization)
 6. [R and Bioconductor - EdgeR and DESeq](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/R-and-Bioconductor-%E2%80%90-EdgeR-and-DESeq)
+7. [EdgeR 4.0](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/EdgeR-4.0)
 
 ## Other Homework
 1. G:Profiler
