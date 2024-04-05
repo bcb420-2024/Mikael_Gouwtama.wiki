@@ -1,14 +1,12 @@
 # Overview
-Reviewing basic R for the Quiz
+* Reviewing basic R for the Quiz
+* Click [here](https://bcb420-2024.github.io/R_basics/) to view the review content
 
 ## Estimated time to complete 
 5 Hours
 
 ## Actual time to complete
 480 minutes
-
-## Click [here](https://bcb420-2024.github.io/R_basics/) to view the review content
-
 
 # Completed Checklist
 - [x] Completed unit 2: Installed R and Rstudio, experiment with seqinr () function
