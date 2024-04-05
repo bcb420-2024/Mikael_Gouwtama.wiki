@@ -67,24 +67,12 @@ In the GOBP data source ```antigen processing and presentation```, there are 115
 
 **Which of the four ovarian cancer expression subtypes do you think this list represents?**
 
-Among the four ovarian cancer expression subtypes, I think the list represents the Immunoreactive subtype. This is because we can see how the top gene sets are associated with the immune response and immune system. In the WikiPathways, the allograph rejection is also related to the immune system as it plays a role in t rejection by 
+Among the four ovarian cancer expression subtypes, I think the list represents the Immunoreactive subtype. This is because we can see how the top gene sets are associated with the immune response and immune system. In the WikiPathways, the allograph rejection is also related to the immune system as it plays a role immune response in the recipient against the graph during a donor. 
 
+In the smaller term size results, we also obtain gene sets related to the immune response, such as antigen presentation and immune regulation interactions.
 
-when transplanting tissue or cells from a genetically different donor to the graft recipient, the alloantigen of the donor induces an immune response in the recipient against the graft.
+**Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+I wasn't able to find any terms associated with it with the 5 - 200 term size restriction.
 
 
