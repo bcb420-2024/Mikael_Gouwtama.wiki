@@ -29,7 +29,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 3. [Cytoscape](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Cytoscape)
 
 ## Assignments
-1. Assignment 1
+1. [Assignment 1](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/A1)
 2. [Assignment 2](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/A2)
 3. [Assignment 3](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/A3)
 
