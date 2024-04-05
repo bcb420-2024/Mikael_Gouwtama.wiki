@@ -9,7 +9,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 1. [Setting up wiki and account](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Setting-up-wiki-and-account)
 2. [Basic R review](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Basic-R-Review)
 
-## Insights!
+## Paper Insights!
 1. [five pillars of computational reproducibility](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/five-pillars-of-computational-reproducibility)
 2. [Reproducibility in bioinformatics Nature](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics)
 3. [RNA sequencing: the teenage years](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/RNA-sequencing:-the-teenage-years)
