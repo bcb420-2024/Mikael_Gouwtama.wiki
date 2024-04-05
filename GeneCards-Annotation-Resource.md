@@ -2,7 +2,7 @@
 
 1. **What sort of data is it? What sort of information does it offer us?**
 
-> * GeneCards is a database that offers detailed annotation information about human genes. It includes data on protein-coding genes, pseudogenes, RNA genes, genetic loci, and clusters. The database provides a wide range of information, such as gene functions, associated proteins, genetic disorders, pathways, orthologs, and paralogs. Each entry or "GeneCard" may include gene names, synonyms, chromosomal locations, and protein functions, and it also includes links to more detailed resources.
+> * [GeneCards](https://www.genecards.org/) is a database that offers detailed annotation information about human genes. It includes data on protein-coding genes, pseudogenes, RNA genes, genetic loci, and clusters. The database provides a wide range of information, such as gene functions, associated proteins, genetic disorders, pathways, orthologs, and paralogs. Each entry or "GeneCard" may include gene names, synonyms, chromosomal locations, and protein functions, and it also includes links to more detailed resources.
 
 2. **When and where was it published?**
 
