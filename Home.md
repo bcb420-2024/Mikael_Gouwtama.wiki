@@ -19,6 +19,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 7. [EdgeR update January 2024](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/EdgeR-4.0)
 8. [Annotation decay](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Outdated-Gene-Annotations)
 9. [ORA gold standard](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/ORA-Gold-Standard)
+10. [GSEA original publication](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/GSEA-original--publication)
 
 ## Other Homework
 1. [G:Profiler](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/G:Profiler)
