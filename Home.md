@@ -25,6 +25,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 ## Other Homework
 1. [G:Profiler](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/G:Profiler)
 2. [Gene Set Enrichment Analysis](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Gene-Set-Enrichment-Analysis-(GSEA))
+3. [GeneCards Annotation Source](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/GeneCards-Annotation-Resource)
 3. [Cytoscape](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Cytoscape)
 
 ## Assignments
