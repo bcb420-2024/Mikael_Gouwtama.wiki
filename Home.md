@@ -20,6 +20,7 @@ Feel free to contact me at mikael.gouwtama@mail.utoronto.ca
 8. [Annotation decay](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Outdated-Gene-Annotations)
 9. [ORA gold standard](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/ORA-Gold-Standard)
 10. [GSEA original publication](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/GSEA-original--publication)
+11. [Enrichment Map pipeline and protocol](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/Enrichment-Map-Pipeline)
 
 ## Other Homework
 1. [G:Profiler](https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/G:Profiler)
